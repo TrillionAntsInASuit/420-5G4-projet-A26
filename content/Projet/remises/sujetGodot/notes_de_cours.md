@@ -11,10 +11,6 @@ Text temp
 
 Text temp
 
-### Comparaison avec d'autres moteurs de jeu.
-
-Text temp
-
 ### Architecture de Godot.
 
 Text temp
@@ -33,4 +29,4 @@ Text temp
 
 ### Sources.
 
-Text temp
+https://docs.godotengine.org/en/stable/

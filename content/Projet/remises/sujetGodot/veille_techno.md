@@ -112,7 +112,9 @@ Text temp
 
 ### Le corpus pour les notes de cours.
 
-Text temp
+https://docs.godotengine.org/en/stable/
+
+Cette source est choisie parce qu’il s’agit de la documentation officielle de Godot.
 
 ### Quelques sources réseaux sociaux / chaine youtube.
 
