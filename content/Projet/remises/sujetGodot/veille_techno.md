@@ -112,7 +112,7 @@ La section sur ce qui distingue Godot dit qu’il est open source, ce qui est co
 
 Dans la section des limites, la documentation confirme que des projets écrits en C# ne peuvent pas être exportés vers le Web dans Godot 4: https://docs.godotengine.org/en/stable/getting_started/step_by_step/scripting_languages.html. Claude dit qu’il n’y a aucune console supportée par Godot, mais que le Steam Deck est supporté: https://docs.godotengine.org/en/4.5/tutorials/platform/consoles.html. La 3D moins avancée qu’Unreal et l’écosystème plus petit qu’Unity viennent des connaissances générales de Claude.
  
-## Réponse de ChatGPT
+{{% expand title="**Réponse de ChatGPT**"%}}
  
 **Voici la réponse donnée de ChatGPT (GPT-6) en utilisant le même prompt, la même date :**
  
@@ -405,6 +405,8 @@ Son architecture repose sur la composition de nœuds, les scènes réutilisables
 Mon avis : si ton objectif est de développer des jeux indépendants, des RPG, des jeux 2D ou des projets expérimentaux, Godot est un excellent choix. Pour une production 3D photoréaliste de grande envergure, Unreal serait généralement plus approprié.
  
 Une distinction importante à retenir : apprendre Godot ne signifie pas seulement apprendre GDScript. Tu apprends également une architecture de moteur de jeu, des systèmes de rendu, de physique, d'animation et de gestion des ressources.
+
+{{% /expand %}}
  
 ## Comparaison méthodologique
  

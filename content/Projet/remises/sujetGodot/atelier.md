@@ -7,8 +7,7 @@ weight = 3
 
 Text + images
 
-### Atelier création jeu 2D: Jeu Serpent Pomme.
-
+### Atelier création jeu 2D: Jeu Pacman.
 Text + code + images
 
 ### Corrigé des exercices.
