@@ -92,7 +92,25 @@ https://godotengine.org/releases/4.3/ (Page de la version 4.3) Moteurs de rendu 
  
 ## Audit des citations
  
-Text temp
+Le tableau comparatif des moteurs de jeu ne provient pas des sources. Claude s’est appuyé sur ses connaissances générales pour le générer.
+
+La partie où Claude mentionne les noeuds et les scènes est fiable, puisqu’elle s’appuie sur la documentation officielle de Godot: https://docs.godotengine.org/en/stable/getting_started/step_by_step/nodes_and_scenes.html.
+
+Claude dit que Godot est un moteur de jeu gratuit et open source qui permet de créer des jeux 2D et 3D et d'exporter vers PC, mobile et Web: https://docs.godotengine.org/en/stable/getting_started/introduction/godot_design_philosophy.html.
+
+Claude dit aussi que la version actuelle est 4.6, tandis que la source citée montre que la version actuelle est 4.7.2.
+
+La partie avec les signaux est aussi fiable: https://docs.godotengine.org/en/stable/classes/class_signal.html.
+
+La section des langages est fiable, car elle est supportée par la documentation: https://docs.godotengine.org/en/stable/getting_started/step_by_step/scripting_languages.html.
+
+La section sur le rendu est simplifiée, et Claude consulte la page de la version 4.3 au lieu de la documentation de la version la plus récente: https://docs.godotengine.org/en/stable/tutorials/rendering/renderers.html.
+
+La section sur l’éditeur est partiellement appuyée par la documentation : https://docs.godotengine.org/en/stable/getting_started/introduction/godot_design_philosophy.html#the-godot-editor-is-a-godot-game. Il est construit avec le moteur, mais la source citée ne mentionne pas qu’il est léger.
+
+La section sur ce qui distingue Godot dit qu’il est open source, ce qui est confirmé par la documentation, et qu’il utilise la 2D native: https://docs.godotengine.org/en/stable/tutorials/2d/index.html. L’architecture simple à apprendre est fausse, car il y a beaucoup plus que des noeuds et des scènes: https://docs.godotengine.org/en/stable/engine_details/architecture/godot_architecture_diagram.html. Le fait que Godot est léger n'est pas dans la documentation.
+
+Dans la section des limites, la documentation confirme que des projets écrits en C# ne peuvent pas être exportés vers le Web dans Godot 4: https://docs.godotengine.org/en/stable/getting_started/step_by_step/scripting_languages.html. Claude dit qu’il n’y a aucune console supportée par Godot, mais que le Steam Deck est supporté: https://docs.godotengine.org/en/4.5/tutorials/platform/consoles.html. La 3D moins avancée qu’Unreal et l’écosystème plus petit qu’Unity viennent des connaissances générales de Claude.
  
 ## Réponse de ChatGPT
  
@@ -443,4 +461,29 @@ Cette source est choisie parce qu’il s’agit de la documentation officielle d
 Tutoriel de jeu vidéo : https://www.youtube.com/watch?v=LOhfqjmasi0
  
 Godot 4 Crash Course : https://youtube.com/playlist?list=PL4cUxeGkcC9iHCXBpxbdsOByZ55Ez4bgF&si=yoRbOh19O-eYBpcw
- 
+
+### Communautés officielles
+
+Godot Forum: https://forum.godotengine.org/
+
+Discord: https://discord.gg/godotengine
+
+Reddit: https://www.reddit.com/r/godot
+
+### Réseaux sociaux officiels
+
+Bluesky: https://bsky.app/profile/godotengine.org
+
+Mastodon: https://mastodon.gamedev.place/@godotengine
+
+YouTube: https://www.youtube.com/c/GodotEngineOfficial
+
+Twitch: https://www.twitch.tv/godotengine_official
+
+### Communautés soutenues par les utilisateurs
+
+Forums: https://godotforums.org/
+
+Programming.Dev: https://programming.dev/c/godot
+
+Godot Café: https://discord.gg/4JBkykG
