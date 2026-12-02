@@ -2,109 +2,102 @@
 title = "Veille technologique"
 weight = 1
 +++
-
-## Information sur la requete
-
+ 
+## Information sur la requête
+ 
 - **Outil**: Claude
-- **Modele et Version**: Sonnet 5.5 
+- **Modèle et version**: Sonnet 5.5
 - **Mode actif**: Medium
-- **Date**: 1 dec 2026, 6:25 PM
-
+- **Date**: 1 déc 2026, 6:25 PM
 ## Prompt
-
+ 
 Explique-moi le fonctionnement de Godot, ses caractéristiques ainsi que ses différences avec les autres moteurs de jeu.
-
+ 
 ## Réponse de LLM
-
+ 
 ##### **Godot Engine : fonctionnement, caractéristiques et comparaison**
+ 
 **Ce que c'est**
-
+ 
 Godot est un moteur de jeu gratuit et open source (licence MIT, d'après mes connaissances générales), développé par une communauté de contributeurs. Il permet de faire des jeux 2D et 3D et d'exporter vers PC, mobile et web.
-
+ 
 **Version actuelle** : d'après le site officiel, Godot 4.6 ouvre une phase de polissage, d'améliorations de confort et d'optimisation des performances. Une première version de maintenance, la 4.6.1, est sortie en février 2026. Je n'ai pas trouvé de version plus récente, mais je ne peux pas exclure qu'il en existe une. Vérifie sur godotengine.org. [godotengine](https://godotengine.org/blog/release/) [godotengine](https://godotengine.org/blog/release/)
-
-
+ 
 **Comment ça fonctionne**
-
+ 
 **Nœuds et scènes**. C'est le cœur de la philosophie de Godot.
-
-Un **nœud** est une brique avec une fonction précise (sprite, caméra, collision, son, bouton d'interface…).
-Une **scène** est un arbre de nœuds sauvegardé comme un ensemble réutilisable. Un joueur, un ennemi, un niveau ou un menu sont chacun une scène.
-Les scènes s'imbriquent : un niveau contient des instances d'ennemis, qui sont elles-mêmes des scènes.
-
-**Signaux.** Un nœud peut émettre un événement (« bouton cliqué », « ennemi mort ») auquel d'autres nœuds s'abonnent. Cela évite de coupler le code directement.
-
+ 
+- Un **nœud** est une brique avec une fonction précise (sprite, caméra, collision, son, bouton d'interface…).
+- Une **scène** est un arbre de nœuds sauvegardé comme un ensemble réutilisable. Un joueur, un ennemi, un niveau ou un menu sont chacun une scène.
+- Les scènes s'imbriquent : un niveau contient des instances d'ennemis, qui sont elles-mêmes des scènes.
+- **Signaux.** Un nœud peut émettre un événement (« bouton cliqué », « ennemi mort ») auquel d'autres nœuds s'abonnent. Cela évite de coupler le code directement.
+ 
 **Langages de script**
-
-**GDScript** : langage maison, proche de Python, intégré à l'éditeur.
-**C#** : via la version « .NET » du moteur.
-**C++ et autres langages** : via GDExtension, pour ajouter des modules natifs sans recompiler le moteur (d'après mes connaissances générales).
-
-**Rendu.** Godot 4 propose plusieurs moteurs de rendu. D'après la page de la version 4.3, les backends Forward+ et Mobile reposent sur le RenderingDevice, et le backend Compatibility était considéré comme complet à partir de cette version. Le choix dépend de la cible : Forward+ pour le haut de gamme, Mobile pour les appareils modestes, Compatibility pour le matériel ancien et le web. [godotengine](https://godotengine.org/releases/4.3/) [godotengine](https://godotengine.org/releases/4.3/)
-
-
+ 
+- **GDScript** : langage maison, proche de Python, intégré à l'éditeur.
+- **C#** : via la version « .NET » du moteur.
+- **C++ et autres langages** : via GDExtension, pour ajouter des modules natifs sans recompiler le moteur (d'après mes connaissances générales).
+- **Rendu.** Godot 4 propose plusieurs moteurs de rendu. D'après la page de la version 4.3, les backends Forward+ et Mobile reposent sur le RenderingDevice, et le backend Compatibility était considéré comme complet à partir de cette version. Le choix dépend de la cible : Forward+ pour le haut de gamme, Mobile pour les appareils modestes, Compatibility pour le matériel ancien et le web. [godotengine](https://godotengine.org/releases/4.3/) [godotengine](https://godotengine.org/releases/4.3/)
+ 
 **Éditeur.** L'éditeur est léger et très intégré (code, scènes, animations, shaders, débogage). Il est lui-même construit avec le moteur, avec le même système de nœuds.
-
+ 
 ![Tableau](../../images/tableau.png)
-
+ 
 Les points forts, les licences et les langages viennent de mes connaissances générales et peuvent avoir changé. Les conditions de licence d'Unity et d'Unreal ont notamment évolué plusieurs fois ces dernières années, donc vérifie les tarifs actuels avant de t'engager.
-
+ 
 **Ce qui distingue vraiment Godot :**
-
->**Open source sans condition.** Tu peux lire, modifier et redistribuer le moteur. Il n'y a ni redevance, ni compte obligatoire.
-
->**Léger.** Il se lance sans installation lourde, ce qui change beaucoup par rapport aux moteurs plus gros.
-
->**2D vraiment native.** La 2D n'est pas de la 3D aplatie : elle travaille en pixels réels, ce qui est un vrai avantage pour les jeux en pixel art.
-
->**Architecture simple à apprendre.** Tout passe par le même concept (nœud/scène), alors que d'autres moteurs empilent davantage de systèmes.
-
-
-
+ 
+> **Open source sans condition.** Tu peux lire, modifier et redistribuer le moteur. Il n'y a ni redevance, ni compte obligatoire.
+ 
+> **Léger.** Il se lance sans installation lourde, ce qui change beaucoup par rapport aux moteurs plus gros.
+ 
+> **2D vraiment native.** La 2D n'est pas de la 3D aplatie : elle travaille en pixels réels, ce qui est un vrai avantage pour les jeux en pixel art.
+ 
+> **Architecture simple à apprendre.** Tout passe par le même concept (nœud/scène), alors que d'autres moteurs empilent davantage de systèmes.
+ 
 **Limites à connaître**
-
->**3D moins avancée qu'Unreal** pour le photoréalisme et les très gros mondes. Godot est correct en 3D, mais pas son terrain de prédilection.
-
->**Écosystème plus petit** : moins de plugins, d'assets et de tutoriels qu'Unity.
-
->**Consoles** : à ma connaissance, il n'y a pas d'export console officiel intégré, à cause des accords de confidentialité des constructeurs. Il faut passer par des prestataires tiers. À vérifier si c'est ta cible.
-
->**C# sur le web**: à ma connaissance, l'export web n'était pas supporté pour C# dans Godot 4, mais je ne sais pas si cela a changé depuis.
-
+ 
+> **3D moins avancée qu'Unreal** pour le photoréalisme et les très gros mondes. Godot est correct en 3D, mais pas son terrain de prédilection.
+ 
+> **Écosystème plus petit** : moins de plugins, d'assets et de tutoriels qu'Unity.
+ 
+> **Consoles** : à ma connaissance, il n'y a pas d'export console officiel intégré, à cause des accords de confidentialité des constructeurs. Il faut passer par des prestataires tiers. À vérifier si c'est ta cible.
+ 
+> **C# sur le web** : à ma connaissance, l'export web n'était pas supporté pour C# dans Godot 4, mais je ne sais pas si cela a changé depuis.
+ 
 Si tu me dis le type de jeu que tu veux faire (2D, 3D, mobile, etc.), je peux te dire si Godot est un bon choix.
-
-## Sources citees par le LLM
-
-https://godotengine.org/blog/release/ (Blog de Godot, versions. La version actualle est 4.6/4.6.1)
-
+ 
+## Sources citées par le LLM
+ 
+https://godotengine.org/blog/release/ (Blog de Godot, versions. La version actuelle est 4.6/4.6.1)
+ 
 https://godotengine.org/releases/4.3/ (Page de la version 4.3) Moteurs de rendu (Forward+, Mobile, Compatibility)
-
-
-## Dicussion
-
-- Nous pouvons remarquer d'abord quels themes le LLM a aborde: Il nous a donne la version actuelle, ainsi qu'une petite definition ce *Godot Engine*. Il nous a ensuite explique comment ca fonctionne avec les noeuds et les scenes, le langage de script qu'il faut utiliser, les moteurs de rendu et l'editeur, qui est construit par le moteur. Nous pouvons voir aussi une comparaison du moteur Godot avec les autres moteurs, dont *Unity*, *Unreal Engine* et *GameMaker* au sujet du cout de la license, les points forts, l'architecture, le langage principal et le code source. Il donne finalement les limites de Godot ainsi que ce qui distingue Godot des autres.
-- Malheureusement, il a oublie certains themes importants:
-> **Le moteur de physique**: Deplace les objets selon des lois simulees et detecte quand ils se touchent. Il existe des moteurs 2D et 3D
-
-> **L'animation**: Les outils utilises pour animer des choses, comme une personne qui marche, un menu qui glisse, etc. AnimationPlayer est un lecteur d'animations qui enregistres les changemenets et AnimationTree, des abres d'animations pour melanger ou enchainer des animations.
-
-> **Le reseau**: Sert a rendre le multijoueur possible, Godot integre une API de multijoueur de haut niveau et des protocoles de bas niveau.
-
-> **Godot 3 vs Godot 4**: Les principales differences entre les deux versions
-
-> **Le Financement**: Comment c'est possible qu'un moteur gratuit et open source soit financie. (Godot foundation)
-
-- Nous pouvons aussi remarque quelques problemes d'exactitude: La version la plus recente de Godot est *4.7*, loin du 4.6 ou 4.3 donne par Claude. A cause du melange de versions, les informations sont melangees et perimees. Par exemple, *4.7* a *AreaLight3D*, un nouveau noeud pour les sources de lumieres rectangulaires, ainsi qu'un changement d'interface avec plus d'informations. Il demande aussi si l'exportation web C# est devenu supporte dans Godot 4, sans le savoir lui-meme.
-
-Nous n'avons jamais utilise Godot avant, donc vous allez nous suivre avec l'apprentissage.
-
-## Audit des citations.
-
+ 
+## Discussion
+ 
+- Nous pouvons remarquer d'abord quels thèmes le LLM a abordés: Il nous a donné la version actuelle, ainsi qu'une petite définition de *Godot Engine*. Il nous a ensuite expliqué comment ça fonctionne avec les nœuds et les scènes, le langage de script qu'il faut utiliser, les moteurs de rendu et l'éditeur, qui est construit par le moteur. Nous pouvons voir aussi une comparaison du moteur Godot avec les autres moteurs, dont *Unity*, *Unreal Engine* et *GameMaker* au sujet du coût de la licence, les points forts, l'architecture, le langage principal et le code source. Il donne finalement les limites de Godot ainsi que ce qui distingue Godot des autres.
+- Malheureusement, il a oublié certains thèmes importants :
+> **Le moteur de physique** : Déplace les objets selon des lois simulées et détecte quand ils se touchent. Il existe des moteurs 2D et 3D
+ 
+> **L'animation** : Les outils utilisés pour animer des choses, comme une personne qui marche, un menu qui glisse, etc. AnimationPlayer est un lecteur d'animations qui enregistre les changements et AnimationTree, des arbres d'animations pour mélanger ou enchaîner des animations.
+ 
+> **Le réseau** : Sert à rendre le multijoueur possible, Godot intègre une API de multijoueur de haut niveau et des protocoles de bas niveau.
+ 
+> **Godot 3 vs Godot 4** : Les principales différences entre les deux versions
+ 
+> **Le Financement** : Comment c'est possible qu'un moteur gratuit et open source soit financé. (Godot foundation)
+ 
+- Nous pouvons aussi remarquer quelques problèmes d'exactitude : La version la plus récente de Godot est *4.7*, loin du 4.6 ou 4.3 donné par Claude. À cause du mélange de versions, les informations sont mélangées et périmées. Par exemple, *4.7* a *AreaLight3D*, un nouveau nœud pour les sources de lumières rectangulaires, ainsi qu'un changement d'interface avec plus d'informations. Il demande aussi si l'exportation web C# est devenue supportée dans Godot 4, sans le savoir lui-même.
+- Nous n'avons jamais utilisé Godot avant, donc vous allez nous suivre avec l'apprentissage.
+ 
+## Audit des citations
+ 
 Text temp
-
-## Reponse de CHATGPT
-
-**Voici la reponse donnee de ChatGPT (GPT-6) en utilisant le meme prompt, la meme date:**
+ 
+## Réponse de ChatGPT
+ 
+**Voici la réponse donnée de ChatGPT (GPT-6) en utilisant le même prompt, la même date :**
+ 
 #### Godot : fonctionnement, caractéristiques et comparaison avec les autres moteurs de jeu
  
 Godot est un moteur de jeu vidéo open source qui permet de développer des jeux en 2D, en 3D, ainsi que des applications interactives. Il est particulièrement apprécié pour sa légèreté, sa flexibilité et son absence de frais de licence.
@@ -123,7 +116,7 @@ Godot repose principalement sur trois concepts fondamentaux :
 - Les scènes (Scenes).
 - Les nœuds (Nodes).
 - Les scripts (Scripts).
-Ces trois éléments constituent la base de son architecture.
+- Ces trois éléments constituent la base de son architecture.
  
 ##### A. Les nœuds (Nodes)
  
@@ -136,7 +129,7 @@ Par exemple :
 - Camera2D : contrôle la caméra d'un jeu 2D.
 - CollisionShape2D : définit une zone de collision.
 - AudioStreamPlayer : permet de jouer des sons.
-Chaque nœud possède des propriétés et des fonctionnalités spécifiques.
+- Chaque nœud possède des propriétés et des fonctionnalités spécifiques.
  
 *[source citée : godotengine.org]*
  
@@ -165,11 +158,11 @@ Par exemple, tu peux créer :
 - Une scène pour les objets.
 - Une scène pour les menus.
 - Une scène pour un niveau complet.
-L'un des avantages de Godot est qu'une scène peut être intégrée dans une autre scène.
+- L'un des avantages de Godot est qu'une scène peut être intégrée dans une autre scène.
  
 Ainsi, tu peux créer un ennemi une seule fois et le réutiliser dans plusieurs niveaux.
  
-*[source citée : docs.godotengine.org]*
+http://docs.godotengine.org
  
 ##### C. Les scripts
  
@@ -220,7 +213,9 @@ Cela permet de construire une architecture modulaire, où les différents élém
  
 C'est une implémentation du patron de conception Observer.
  
-*[source citée : Godot Engine (latest) documentation in English, +1 autre source]*
+https://docs.godotengine.org/en/stable/getting_started/introduction/godot_design_philosophy.html?utm_source=chatgpt.com
+ 
+https://docs.godotengine.org/en/latest/getting_started/introduction/key_concepts_overview.html?utm_source=chatgpt.com
  
 #### 2. Les caractéristiques principales de Godot
  
@@ -256,7 +251,7 @@ Tu peux développer un projet et l'exporter vers plusieurs plateformes :
 - Android et iOS.
 - Web.
 - Consoles, avec des solutions de portage tierces.
-Attention : le support des consoles nécessite généralement un partenaire spécialisé et n'est pas aussi direct que l'exportation vers PC.
+- Attention : le support des consoles nécessite généralement un partenaire spécialisé et n'est pas aussi direct que l'exportation vers PC.
  
 Godot utilise également plusieurs moteurs de rendu :
  
@@ -266,7 +261,9 @@ Godot utilise également plusieurs moteurs de rendu :
 | Mobile | Appareils mobiles et scènes moins complexes |
 | Compatibility | Compatibilité matérielle plus large |
  
-*[source citée : Godot Engine (4.5) documentation in English, +1 autre source]*
+https://docs.godotengine.org/en/latest/about/list_of_features.html?utm_source=chatgpt.com
+ 
+https://docs.godotengine.org/en/4.5/getting_started/introduction/introduction_to_godot.html?utm_source=chatgpt.com
  
 #### 3. Comparaison avec les autres moteurs de jeu
  
@@ -334,7 +331,11 @@ Godot est entièrement gratuit et distribué sous licence MIT. Tu peux modifier 
  
 Unity et Unreal ont des modèles commerciaux et des conditions de licence qui leur sont propres.
  
-*[source citée : Godot Engine, +2 autres sources]*
+https://docs.godotengine.org/en/latest/about/list_of_features.html?utm_source=chatgpt.com
+ 
+https://docs.godotengine.org/en/stable/getting_started/introduction/godot_design_philosophy.html?utm_source=chatgpt.com
+ 
+https://godotengine.org/features/?utm_source=chatgpt.com
  
 #### 4. Avantages et inconvénients de Godot
  
@@ -373,10 +374,10 @@ Je te conseillerais de commencer avec GDScript, même si tu connais C#. Cela te 
  
 Pour apprendre, voici les ressources officielles :
  
-- Télécharger Godot.
-- Documentation officielle.
-- Fonctionnalités de Godot.
-- Code source sur GitHub.
+- [Télécharger Godot.](https://godotengine.org/)
+- [Documentation officielle.](https://docs.godotengine.org/en/stable/?utm_source=chatgpt.com)
+- [Fonctionnalités de Godot.](https://godotengine.org/features/?utm_source=chatgpt.com)
+- [Code source sur GitHub.](https://github.com/godotengine/godot?utm_source=chatgpt.com)
 #### 7. Résumé
  
 Godot n'est pas simplement une alternative gratuite à Unity ou Unreal. Il possède sa propre philosophie de développement.
@@ -386,37 +387,60 @@ Son architecture repose sur la composition de nœuds, les scènes réutilisables
 Mon avis : si ton objectif est de développer des jeux indépendants, des RPG, des jeux 2D ou des projets expérimentaux, Godot est un excellent choix. Pour une production 3D photoréaliste de grande envergure, Unreal serait généralement plus approprié.
  
 Une distinction importante à retenir : apprendre Godot ne signifie pas seulement apprendre GDScript. Tu apprends également une architecture de moteur de jeu, des systèmes de rendu, de physique, d'animation et de gestion des ressources.
-
-## Comparaison méthodologique.
-
-**Voici un tableau comparant le resultat de Claude, celui de ChatGPT avec le meme prompt et une recherche manuelle**
-
+ 
+## Comparaison méthodologique
+ 
+**Voici un tableau comparant le résultat de Claude, celui de ChatGPT avec le même prompt et une recherche manuelle**
+ 
 | Critère | Claude (Sonnet 5.5, medium) | ChatGPT | Recherche manuelle |
 |---|---|---|---|
 | Temps requis | 1 minute | 1 minute | ~15 minutes |
-| Longueur et structure | Réponse courte, sections thématiques | Réponse longue, 7 sections, exemple de code, plusieurs tableaux | Longs articles: (https://www.logiscool.com/fr-ch/blog/coding-tech/learn-the-5-most-important-features-of-godot-engine-with-us) (https://godotengine.org/features/) |
-| Sources affichées | 2 URL distinctes (blogue des versions, page de la 4.3) | 5 URL | Toutes connues, puisque ouvertes directement |
+| Longueur et structure | Réponse courte, sections thématiques | Réponse longue, 7 sections, exemple de code, plusieurs tableaux | Longs articles : (https://www.logiscool.com/fr-ch/blog/coding-tech/learn-the-5-most-important-features-of-godot-engine-with-us) (https://godotengine.org/features/) |
+| Sources affichées | 2 URL distinctes (blogue des versions, page de la 4.3) | Plusieurs URL, dont certains en double | Toutes connues, puisque ouvertes directement |
 | Part de l'information sourcée | faible : licence, langages, tableau comparatif et limites viennent de la mémoire du modèle | sources avec photos et code | 100 % |
 | Distinction mémoire / sources | Oui, indiquée dans le texte (« d'après mes connaissances générales ») | Aucune distinction dans le texte | Sans objet |
 | Versions de Godot citées | 4.6 / 4.6.1 (actuelle), 4.3 (rendu) | 4.5 (rendu), aucune version actuelle indiquée | à compléter |
-| Thèmes présents | Nœuds, scènes, signaux, langages, rendu, éditeur, limites, export console et web | Nœuds, scènes, scripts, signaux, 2D, 3D, animation, shaders, débogage, export, rendu, cas d'usage | Meme que ChatGPT, incluant le reseau, financement, version actuelle |
-| Thèmes absents | Physique, animation, réseau, Godot 3 contre 4, financement | Réseau, Godot 3 contre 4, financement, version actuelle | Rien |
-| Personnalisation | Aucune | Oui, dependemment des anciens chats, la reponse va varier | Oui |
+| Thèmes présents | Nœuds, scènes, signaux, langages, rendu, éditeur, limites, export console et web | Nœuds, scènes, scripts, signaux, 2D, 3D, animation, shaders, débogage, export, rendu, cas d'usage | Même que ChatGPT, incluant le réseau, financement, version actuelle |
+| Thèmes absents | Physique, animation, réseau, Godot 3 contre 4, financement | Réseau, Godot 3 contre 4, financement, version actuelle | Sans objet |
+| Personnalisation | Aucune | Oui, dépendamment des anciens chats, la réponse va varier | Sans objet |
 | Opinion du modèle | Non, constats et invitation à vérifier | Oui (« Mon avis », conseil de commencer par GDScript) | Sans objet |
-| Exactitude (après vérification) | Quelques anciennes informations | Plus precis que Claude, mais un peu hors-date | On trouve ce qu'on veut |
-| Actualité | 4.6 | 4.5 | 4.7 |
+| Exactitude (après vérification) | Quelques anciennes informations | Plus précis que Claude, mais un peu hors-date | Sans objet |
+| Actualité | 4.6 | Aucune | 4.7 (https://godotengine.org/releases/4.7/) |
+ 
+## Source pivot
 
-### Source pivot.
+| Élément | Valeur |
+|---|---|
+| Source retenue | [Godot's design philosophy](https://docs.godotengine.org/en/stable/getting_started/introduction/godot_design_philosophy.html) |
+| Complément | [Overview of Godot's key concepts](https://docs.godotengine.org/en/stable/getting_started/introduction/key_concepts_overview.html) |
+| Auteur | Équipe et communauté de Godot (documentation officielle) |
+| Version de la documentation | stable (noter la version affichée lors de la consultation) |
+| Date de consultation | 2026-12-01 |
+| Trouvée par | ChatGPT (liens cités dans sa réponse) |
 
-Text temp
+| Thème des LLM | Couvert par la source ? | Plus de détails ? |
+|---|---|---|
+| Nœuds et scènes | Oui (pivot et complément) | Oui : héritage de scènes, et les nœuds ne fonctionnent pas comme les composants d'autres moteurs |
+| Signaux | Oui (complément) | Non : même niveau que les LLM, avec le patron Observer |
+| Langages | Partiel | Oui : GDScript, C#, GDExtension |
+| 2D native (pixels) | Oui | Oui : moteurs 2D et 3D séparés |
+| Éditeur construit avec le moteur | Oui | Oui : annotation @tool, éditeur en C++ |
+| Licence MIT | Oui | Oui : aucune contrainte sur les jeux créés |
+| Rendu (Forward+, Mobile, Compatibility) | Non | Sans objet (autre page à trouver) |
+| Export | Non | Sans objet (autre page à trouver) |
+| Comparaison avec les autres moteurs | Non (la page l'exclut explicitement) | Sans objet |
 
-### Le corpus pour les notes de cours.
 
+ 
+## Le corpus pour les notes de cours
+ 
 https://docs.godotengine.org/en/stable/
-
+ 
 Cette source est choisie parce qu’il s’agit de la documentation officielle de Godot.
-
-### Quelques sources réseaux sociaux / chaine youtube.
-
-Tutoriel de jeu video: https://www.youtube.com/watch?v=LOhfqjmasi0
-Godot 4 Crash Course: https://youtube.com/playlist?list=PL4cUxeGkcC9iHCXBpxbdsOByZ55Ez4bgF&si=yoRbOh19O-eYBpcw
+ 
+## Quelques sources réseaux sociaux / chaîne YouTube
+ 
+Tutoriel de jeu vidéo : https://www.youtube.com/watch?v=LOhfqjmasi0
+ 
+Godot 4 Crash Course : https://youtube.com/playlist?list=PL4cUxeGkcC9iHCXBpxbdsOByZ55Ez4bgF&si=yoRbOh19O-eYBpcw
+ 
