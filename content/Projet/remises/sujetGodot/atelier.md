@@ -3,4 +3,14 @@ title = "Atelier"
 weight = 3
 +++
 
-Votre atelier, avec un éventuelle lien vers un repos git.
+### Installation Godot.
+
+Text + images
+
+### Atelier création jeu 2D: Jeu Serpent Pomme.
+
+Text + code + images
+
+### Corrigé des exercices.
+
+Text + code + images
