@@ -75,14 +75,28 @@ Si tu me dis le type de jeu que tu veux faire (2D, 3D, mobile, etc.), je peux te
 
 ## Sources citees par le LLM
 
-https://godotengine.org/blog/release/
+https://godotengine.org/blog/release/ (Blog de Godot, versions. La version actualle est 4.6/4.6.1)
 
-https://godotengine.org/releases/4.3/
+https://godotengine.org/releases/4.3/ (Page de la version 4.3) Moteurs de rendu (Forward+, Mobile, Compatibility)
 
 
-#### Dicussion
+## Dicussion
 
-Text discussion
+- Nous pouvons remarquer d'abord quels themes le LLM a aborde: Il nous a donne la version actuelle, ainsi qu'une petite definition ce *Godot Engine*. Il nous a ensuite explique comment ca fonctionne avec les noeuds et les scenes, le langage de script qu'il faut utiliser, les moteurs de rendu et l'editeur, qui est construit par le moteur. Nous pouvons voir aussi une comparaison du moteur Godot avec les autres moteurs, dont *Unity*, *Unreal Engine* et *GameMaker* au sujet du cout de la license, les points forts, l'architecture, le langage principal et le code source. Il donne finalement les limites de Godot ainsi que ce qui distingue Godot des autres.
+- Malheureusement, il a oublie certains themes importants:
+> **Le moteur de physique**: Deplace les objets selon des lois simulees et detecte quand ils se touchent. Il existe des moteurs 2D et 3D
+
+> **L'animation**: Les outils utilises pour animer des choses, comme une personne qui marche, un menu qui glisse, etc. AnimationPlayer est un lecteur d'animations qui enregistres les changemenets et AnimationTree, des abres d'animations pour melanger ou enchainer des animations.
+
+> **Le reseau**: Sert a rendre le multijoueur possible, Godot integre une API de multijoueur de haut niveau et des protocoles de bas niveau.
+
+> **Godot 3 vs Godot 4**: Les principales differences entre les deux versions
+
+> **Le Financement**: Comment c'est possible qu'un moteur gratuit et open source soit financie. (Godot foundation)
+
+- Nous pouvons aussi remarque quelques problemes d'exactitude: La version la plus recente de Godot est *4.7*, loin du 4.6 ou 4.3 donne par Claude. A cause du melange de versions, les informations sont melangees et perimees. Par exemple, *4.7* a *AreaLight3D*, un nouveau noeud pour les sources de lumieres rectangulaires, ainsi qu'un changement d'interface avec plus d'informations. Il demande aussi si l'exportation web C# est devenu supporte dans Godot 4, sans le savoir lui-meme.
+
+Nous n'avons jamais utilise Godot avant, donc vous allez nous suivre avec l'apprentissage.
 
 ### Audit des citations.
 
