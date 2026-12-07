@@ -55,7 +55,7 @@ Nous allons travailler hors de classroom pour le projet, Microsoft l'a supprimé
 
 Vous allez faire un `fork` du dépôt d'origine, c'est-à-dire faire une copie sur votre compte git du dépôt. Vous allez pouvoir travailler comme vous voulez sur votre dépôt, une fois votre contribution terminée, vous allez faire une `pull-request` pour intégrer vos changements sur le dépôt principale.
 
-{{% expand title="**Détails de la procédure de fork avec GitHub**"%}}
+{{% details title="**Détails de la procédure de fork avec GitHub**"%}}
 
 ![alt text](forkGH.png)
 
@@ -76,7 +76,7 @@ Votre dernier commit devra contenir `[REMISE]`, et vous ferez ensuite une pull-r
 
 ---
 
-{{% /expand %}}
+{{% /details %}}
 
 
 ## Utilisation générale de git

@@ -158,11 +158,11 @@ int main(){
     return 0;
 }
 ```
-{{% expand title="Affichage :" %}} 
+{{% details title="Affichage :" %}} 
 ```
 1 2 3 4 6 7 8 9 
 ```
-{{% /expand %}}
+{{% /details %}}
 
 Exemple de l'instruction `break`:
 ```C++
@@ -184,11 +184,11 @@ int main(){
     return 0;
 }
 ```
-{{% expand title="Affichage :" %}} 
+{{% details title="Affichage :" %}} 
 ```
 1 2 3 4
 ```
-{{% /expand %}}
+{{% /details %}}
 
 ### goto
 Exemple :

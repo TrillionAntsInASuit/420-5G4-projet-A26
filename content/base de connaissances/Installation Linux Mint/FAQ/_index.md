@@ -11,7 +11,7 @@ La manière principale d'utiliser tout ces outils passe par le **menu Mint** en 
 
 ## Installer de nouveaux outils
 
-{{% expand title="**Cliquer pour déplier :**" %}} 
+{{% details title="**Cliquer pour déplier :**" %}} 
 
 Il existe un application graphique pour vous permettre d'installer des applications. 
 
@@ -24,11 +24,11 @@ Vous y retrouverez les mêmes applications qu'avec la commande `apt install` plu
 ![alt text](image-2.png?width=25vw)
 
 ![alt text](image-12.png?width=25vw)
-{{% /expand %}}
+{{% /details %}}
 
 ## Capture d'écran
 
-{{% expand title="**Cliquer pour déplier :**" %}} 
+{{% details title="**Cliquer pour déplier :**" %}} 
 
 > [!tip]
 > Ouvrez le menu Mint <i class="fa-brands fa-windows"></i> et tapez : 
@@ -68,12 +68,12 @@ Utilisez la commande `flameshot gui`
 
 Sélectionner ensuite le raccourci de votre choix. Par exemple <kbd>ctrl</kbd>+<kbd>shift</kbd>+<kbd>s</kbd>
 
-{{% /expand %}}
+{{% /details %}}
 
 ## Changer la disposition des écrans
 
 
-{{% expand title="**Cliquer pour déplier :**" %}} 
+{{% details title="**Cliquer pour déplier :**" %}} 
 > [!tip]
 > Ouvrez le menu Mint <i class="fa-brands fa-windows"></i> et tapez : 
 > - `param` (ou `settings` en anglais)
@@ -86,12 +86,12 @@ Sélectionner ensuite le raccourci de votre choix. Par exemple <kbd>ctrl</kbd>+<
 
 Repositionnez vos écrans et cliquez sur appliquer.
 
-{{% /expand %}}
+{{% /details %}}
 
 
 ## Affichage des icones dans LibreOffice
 
-{{% expand title="**Cliquer pour déplier :**" %}} 
+{{% details title="**Cliquer pour déplier :**" %}} 
 
 Il est possible que dans certains cas l'affichage des icones dans LibreOffice ne soient pas très visible. Ce problème est lié au thème utilisé.
 
@@ -108,4 +108,4 @@ Sélectionnez la catégorie thèmes et sélectionnez en un qui fonctionne pour v
 ![alt text](image-10.png?width=25vw)
 
 ![alt text](image-11.png)
-{{% /expand %}}
+{{% /details %}}

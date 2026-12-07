@@ -7,7 +7,7 @@ weight: 1
 
 On vous recommande d'utiliser linux Mint pour ce cours, de préférence avec le gestionnaire de fenêtre cinnamon. Vous trouverez l'iso [ici](https://www.linuxmint.com/edition.php?id=326). 
 
-{{% expand title="**Détails avec capture d'écran**" %}} 
+{{% details title="**Détails avec capture d'écran**" %}} 
 1. Sélectionner `Start Linux Mint`
 
 ![alt text](image.png)
@@ -44,7 +44,7 @@ On vous recommande d'utiliser linux Mint pour ce cours, de préférence avec le 
 
 12. **L’environnement est installé, il faut le mettre à jour.** 
 
-{{% /expand %}} 
+{{% /details %}} 
 
 ## Mise à jour de l'environement
 
@@ -59,7 +59,7 @@ Ecrire les commandes suivantes :
 1. Si proposer : `O/n`, faire `Entrée`
 
 
-{{% expand title="**alternative graphique :**" %}} 
+{{% details title="**alternative graphique :**" %}} 
 
 > [!warning] Attention
 > Ne pas mettre à jour vers un miroir local, votre linux ne pourra plus se mettre à jour au cegep.
@@ -87,7 +87,7 @@ En utilisant l'outil intégré de Mint en bas a droite de votre écran :
 Et maintenant votre systeme est à jour prêt pour la suite.
 
 ![alt text](image-17.png)
-{{% /expand %}} 
+{{% /details %}} 
 
 **Installation terminée !**
 
@@ -104,7 +104,7 @@ $ sudo apt install -y virtualbox
 
 Entrez votre mot de passe quand il est demandé.
 
-{{% expand title="**alternative graphique :**" %}} 
+{{% details title="**alternative graphique :**" %}} 
 ![alt text](image-18.png)
 
 ![alt text](image-19.png)
@@ -114,7 +114,7 @@ Entrez votre mot de passe quand il est demandé.
 ![alt text](image-21.png)
 
 **Tapez votre mot de passe.**
-{{% /expand %}}
+{{% /details %}}
 
 ## Installation d'outils de développement
 

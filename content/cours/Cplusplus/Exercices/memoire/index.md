@@ -90,7 +90,7 @@ int main() {
 
 ---
 
-{{% expand title="**Explications détaillées et correction**" %}} 
+{{% details title="**Explications détaillées et correction**" %}} 
 
 ### Analyse des problèmes mémoire
 
@@ -207,4 +207,4 @@ int main() {
 * **Toute modification de l'adresse pointée** par un pointeur passé à une fonction nécessite un pointeur de pointeur (`type**`) en C pur (ou une référence de pointeur `type*&` en C++).
 * Après un `delete`, il est recommandé de réinitialiser le pointeur à `nullptr` pour éviter une réutilisation accidentelle.
 
-{{% /expand %}} 
+{{% /details %}} 

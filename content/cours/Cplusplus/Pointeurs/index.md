@@ -50,9 +50,9 @@ int* ptrSum = &sum;
 float* ptrAverage;
 ```
 
-{{% expand title="Pointeurs sans type"%}}
+{{% details title="Pointeurs sans type"%}}
 Dans des cas rares, on peut avoir besoin d'un pointeur sans type, ce sont les void pointers `void*`. Pour plus d'informations : https://www.geeksforgeeks.org/c/void-pointer-c-cpp/
-{{% /expand %}}
+{{% /details %}}
 
 Ici, on déclare le pointeur de type `int` avec `int* ptrSum`, puis on l'initialise avec `= &sum`. Le `&` signifie que l'on veut l'adresse de la variable `sum`. On peut utiliser l'opérateur `&` sur toutes les variables.
 
