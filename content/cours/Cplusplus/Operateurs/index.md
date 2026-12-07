@@ -82,7 +82,7 @@ int main() {
 
 Le C++ suit les règles mathématique usuelle.
 
-{{% details title="Référence complète de l'ordre précédence" %}}
+{{% expand title="Référence complète de l'ordre précédence" %}}
 Organiser par ordre d'importance (1ere ligne évaluée en premier, dernière ligne dernier).
 | Operator                     | Name                                 | Associativity |
 |-----------------------------|--------------------------------------|----------------|
@@ -103,7 +103,7 @@ Organiser par ordre d'importance (1ere ligne évaluée en premier, dernière lig
 | `=` `+=` `-=` `*=` `/=` `%=` `&=` `^=` `\|=` `<<=` `>>=` | Assignment and compound assignment | Right |
 | `,`                          | Comma                               | Left           |
 
-{{% /details %}}
+{{% /expand %}}
 
 
 ## Sources

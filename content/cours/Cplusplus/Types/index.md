@@ -198,7 +198,7 @@ pt1.x = 10;
 
 Une union ressemble à une structure, mais l'espace mémoire est partagé entre les membres. Son usage est assez rare.
 
-{{% details title="Exemple d'union" %}}
+{{% expand title="Exemple d'union" %}}
 ```C++
 #include <iostream>
 using namespace std;
@@ -228,12 +228,12 @@ Résultat d'exécution :
 a.i: 65
 a.c: A
 ```
-{{% /details %}}
+{{% /expand %}}
 
 ### Les énumérations
 Principalement utilisé pour attribuer des noms à des constantes entières. Ces noms facilitent la lecture et la maintenance du programme.
 
-{{% details title="Exemple d'énumération" %}}
+{{% expand title="Exemple d'énumération" %}}
 ```C++
 #include <iostream>
 using namespace std;
@@ -257,14 +257,14 @@ Résultat d'exécution :
 ```
 2
 ```
-{{% /details %}}
+{{% /expand %}}
 
 ### Typedef et using
 
 Le langage C++ vous permet de définir explicitement de nouveaux noms de types de données à l'aide des mots-clés typedef ou using. Ceux-ci ne créent pas une nouvelle classe de données, mais définissent plutôt un nom pour un type existant.
 
 
-{{% details title="Exemple de `typdef` et `using`" %}}
+{{% expand title="Exemple de `typdef` et `using`" %}}
 ```C++
 #include <iostream>
 using namespace std;
@@ -286,7 +286,7 @@ int main() {
     return 0;
 }
 ```
-{{% /details %}}
+{{% /expand %}}
 
 ### Les classes
 

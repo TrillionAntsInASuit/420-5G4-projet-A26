@@ -132,7 +132,7 @@ Il est possible de pousser ses propres images sur le *docker hub*. Mais cela est
 En spécifiant le processus de construction dans un Dockerfile, vous pouvez automatiser et répliquer le processus de création d'image, assurant ainsi la cohérence entre les environnements.
 
 
-{{% details title="Courte référence sur les commandes" %}} 
+{{% expand title="Courte référence sur les commandes" %}} 
 Voici un exemple de Dockerfile pour un conteneur nodejs
 
 ```dockerfile
@@ -156,7 +156,7 @@ CMD ["node", "app.js"]
 Pour plus de détails :
 - https://docs.docker.com/reference/dockerfile/
 
-{{% /details %}}
+{{% /expand %}}
 
 ## Les conteneurs
 

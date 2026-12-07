@@ -24,7 +24,7 @@ L'architecture de godot est faite en sorte que les responsabilites du moteur son
 
 > **Les nœuds**: Les éléments fondamentaux du jeu. Ils permettent de créer des objets, de gérer leurs propriétés et de définir leurs comportements. (Afficher une image, jouer un son, etc.)
 
-![noeuds](../../images/nodes_and_scenes_nodes.webp)
+![noeuds](../images/nodes_and_scenes_nodes.webp)
 
 ### Architecture interne
 
