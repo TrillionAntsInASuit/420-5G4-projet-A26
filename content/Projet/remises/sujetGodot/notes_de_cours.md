@@ -93,23 +93,79 @@ Comment ça fonctionne :
 3. Le nœud qui est supposé recevoir le signal s'y connecte, soit dans l'éditeur (l'onglet des signaux du nœud), soit dans le code.
 4. Une fois connecté (ou reçu), la fonction appropriée est exécutée
 
-## Fonctionnalités de Godot
+### Fonctionnalités de Godot
 <!-- Features https://docs.godotengine.org/en/stable/about/list_of_features.html -->
 
 Text temp
 
-## Programmation avec GDScript
+### Programmation avec GDScript
 <!-- https://docs.godotengine.org/en/stable/tutorials/scripting/gdscript/index.html -->
 
-Text temp
-
-## Différences entre jeu 2D et jeu 3D dans Godot
+#### Référence GDScript.
 
 Text temp
 
-## Sources
+#### Langages dynamiques.
+
+Text temp
+
+#### Propriétés exportées.
+
+Text temp
+
+#### Commentaires de documentation.
+
+Text temp
+
+#### Bonnes pratiques pour GDScript.
+
+Text temp
+
+#### Typage statique.
+
+Text temp
+
+#### Système d’avertissement.
+
+Text temp
+
+#### Chaînes de format.
+
+Text temp
+
+### Différences entre 2D et 3D dans Godot.
+
+#### 2D
+
+Godot contient un moteur de rendu dédié, un système physique et des fonctionnalités conçues spécifiquement pour la 2D. Il faut utiliser l'espace de travail 2D pour faire les scènes 2D, créer des niveaux ou créer des interfaces utilisateurs. Pour utiliser l'espace de travail 2D, il faut soit sélectionner un nœud 2D dans l'arborescence des scènes, soit utiliser le sélecteur d'espace de travail situé en haut de l'éditeur. L'éditeur contient des tabulations pour changer de scènes. Dans la fenêtre d'affichage 2D, il est possible de déposer des nœuds compatibles. Sans touche, le nœud est ajouté comme frère. S'il s'agit du nœud racine, il est ajouté comme enfant. Avec SHIFT appuyé, le nœud est ajouté comme enfant du nœud sélectionné. Avec ALT appuyé, le nœud est ajouté comme enfant du nœud racine. Avec les deux appuyés, le type de nœud est sélectionnable.
+
+La barre d'outils contient Mode Sélection (Q), Mode Déplacement (W), Mode Rotation (E), Mode Mise à l’échelle (S), Afficher la liste des nœuds sélectionnables à la position du clic, Pivot de rotation, Mode Panoramique (G), Mode Règle, Utiliser l’alignement intelligent, Utiliser l’alignement sur la grille, Utiliser l’alignement de rotation, Utiliser l’alignement d’échelle, Alignement relatif, Utiliser l’alignement au pixel, Alignement intelligent, Configurer l’alignement, Verrouiller les nœuds sélectionnés (Ctrl + L), Grouper les nœuds sélectionnés (Ctrl + G), Options du squelette et Menu Affichage.
+
+Il y a seulement les axes x et y dans l'éditeur 2D. Dans la fenêtre d'affichage, il y a une ligne rouge et une ligne verte. Rouge est pour l'axe x et vert est pour l'axe y. À droite et en bas signifient les directions positives. L'intersection de ces lignes est l'origine : x : 0 et y : 0.
+
+Dans la fenêtre d'affichage, un clic du bouton du milieu permet de glisser la vue. Le bouton en haut à gauche permet de centrer le nœud sélectionné sur l'écran. Les barres noires en haut et à gauche de la vue sont des règles qui permettent de s'orienter. S'il y a au moins un nœud dans la scène, il est possible de créer un guide en glissant les règles vers la fenêtre d'affichage. Le menu d'affichage contient Grille, Afficher les repères temporaires, Afficher les règles, Afficher les guides, Afficher l’origine, Afficher la fenêtre d’affichage, Gizmos (indicateurs visuels), Centrer la sélection, Adapter la vue à la sélection, Effacer les guides, Aperçu de l’échelle du canevas, Aperçu du thème.
+
+CanvasItem est le nœud pour le 2D, Node2D est le nœud pour les objets de jeu 2D et Control est le nœud pour les GUI. Il est possible d'utiliser des nœuds 3D dans une scène 2D en utilisant un SubViewport.
+
+#### 3D
+
+Dans Godot, la plupart des nœuds dans le 2D et le 3D sont similaires. Pour utiliser l'espace de travail 3D, il faut soit sélectionner un nœud 3D dans l'arborescence des scènes, soit utiliser le sélecteur d'espace de travail situé en haut de l'éditeur. L'éditeur contient des tabulations pour changer de scènes.
+
+La barre d'outils contient Mode Transformation (Q), Mode Déplacement (W), Mode Rotation (E), Mode Mise à l’échelle (R), Mode Sélection (V), Afficher la liste des nœuds sélectionnables à l’emplacement du clic, Mode Règle (M), Verrouiller les nœuds sélectionnés (Ctrl + L), Grouper les nœuds sélectionnés (Ctrl + G), Utiliser l’espace local (T), Utiliser le mode Trackball (U), Préserver la transformation des enfants (P), Utiliser l’alignement (Y), Activer l’aperçu de la lumière du soleil, Activer l’aperçu de l’environnement, Modifier les paramètres du soleil et de l’environnement (trois points), Menu Transformation, Aligner l’objet sur le sol, Boîte de dialogue Transformation, Paramètres d’alignement et Menu Affichage.
+
+Il y a les axes x, y et z dans l'éditeur 3D. Dans la fenêtre d'affichage, il y a trois lignes. La ligne rouge est pour l'axe x, la coordonnée qui signifie les côtés. La ligne verte est pour l'axe y, la coordonnée qui signifie le haut et le bas. La ligne bleue est pour l'axe z, la coordonnée qui signifie l'avant et l'arrière. Pour déplacer un objet sur un axe, il faut maintenir un clic sur sa flèche et glisser sur l'axe. Il est aussi possible de cliquer et maintenir sur un arc pour faire pivoter un objet.
+
+Dans la fenêtre d'affichage, un clic du milieu permet d'orbiter autour du centre de ce qui est sur l'écran. Ceci est aussi possible en maintenant un clic droit sur l'outil de manipulation qui est situé en haut à droite de la fenêtre d'affichage. Un clic gauche sur l’un des cercles colorés permet d’activer la vue orthogonale correspondante et de mettre à jour le menu des vues de la fenêtre d’affichage. Il est possible d'activer la vue en perspective sur le menu d'affichage de la fenêtre d'affichage. Avec un clic droit sur la fenêtre d'affichage ou avec SHIFT+F, il est possible d'aller en mode observation libre. Il faut utiliser les touches WASD pour se déplacer, E pour aller en haut et Q pour aller en bas. Pour quitter ce mode, il suffit de refaire un clic droit sur la fenêtre d'affichage ou d'utiliser SHIFT+F. Dans le mode observation libre, il est possible d'utiliser SHIFT et ALT pour augmenter et diminuer la vitesse temporairement. Pour un changement de vitesse permanent, il suffit d'utiliser la molette de souris vers le haut pour l'augmenter et vers le bas pour le réduire.
+
+Node3D est le nœud pour tout ce qui est 3D. Contrairement au 2D, où le chargement du contenu image et le dessin sont simples, les contenus 3D doivent être créés avec des outils 3D spéciaux. Il est possible d'importer des modèles 3D créés avec des outils externes dans Godot. Il est aussi possible de créer du geometry directement à l'aide de ArrayMesh. Il faut juste créer des tableaux et utiliser la fonction ArrayMesh.add_surface_from_arrays(). Pour créer un simple geometry, il suffit d'utiliser ImmediateMesh dans un nœud MeshInstance3D. Pour faire un jeu 2D dans un environnement 3D, il faut utiliser une caméra fixe qui ne pivote pas et des nœuds comme Sprite3D et AnimatedSprite3D.
+
+Godot offre un nœud WorldEnvironment qui permet de modifier la couleur d’arrière-plan, de choisir le mode d’arrière-plan et d’appliquer plusieurs effets de post-traitement intégrés. Une scène 3D qui manque de WorldEnvironment ou de DirectionalLight3D utilise un aperçu pour l’environnement et la lumière. Cet aperçu est seulement visible dans l’éditeur et peut être annulé si l’icône dans le menu est appuyée. Pour afficher les objets de la scène, il faut avoir le nœud Camera3D. Les caméras peuvent fonctionner en projection orthogonale ou perspective. Les caméras sont associées à une fenêtre d'affichage parente ou grand-parente. La racine de l'arborescence de la scène est une fenêtre d'affichage, alors les caméras vont s’afficher sur la racine par défaut. Pour afficher une autre fenêtre d’affichage, il faut ajouter une caméra comme enfant à cette dernière. La première caméra qui entre dans l'arborescence de la scène deviendra la caméra active. La propriété <<current>> change la caméra active. Si une caméra active quitte, la première caméra dans l'arborescence deviendra la caméra active.
+
+### Sources.
 
 https://docs.godotengine.org/en/stable/
+https://docs.godotengine.org/en/stable/tutorials/2d/introduction_to_2d.html
+https://docs.godotengine.org/en/stable/tutorials/3d/introduction_to_3d.html
 https://docs.godotengine.org/fr/4.x/getting_started/step_by_step/nodes_and_scenes.html?trk=article-ssr-frontend-pulse_little-text-block
 https://docs.godotengine.org/fr/4.x/engine_details/architecture/godot_architecture_diagram.html
 https://docs.godotengine.org/fr/4.x/getting_started/step_by_step/signals.html
