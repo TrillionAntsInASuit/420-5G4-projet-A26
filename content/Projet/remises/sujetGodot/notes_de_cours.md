@@ -12,10 +12,6 @@ Le site officiel de Godot le décrit ainsi : "Godot Engine est un moteur de jeu 
 
 Godot est open source sous la licence permissive du MIT. Le financement de Godot est fait par la fondation à but non lucratif de Godot Foundation.
 
-## Avantages et inconvénients
-
-Text temp
-
 ## Architecture de Godot
 <!-- https://docs.godotengine.org/en/stable/engine_details/architecture/godot_architecture_diagram.html -->
 
@@ -99,37 +95,120 @@ Comment ça fonctionne :
 Text temp
 
 ### Programmation avec GDScript
-<!-- https://docs.godotengine.org/en/stable/tutorials/scripting/gdscript/index.html -->
+<!-- https://docs.godotengine.org/fr/4.x/tutorials/scripting/gdscript/gdscript_basics.html -->
 
-#### Référence GDScript.
+#### Identifiants
+
+Les identifiants de Godot peuvent utiliser des lettres a-z et A-Z, les chiffres 0-9 et le symbole _. L'identifiant ne peut pas commencer par une chiffre. L'identifiant peut aussi contenir la majorité des caractères Unicode qui font partie de UAX#31.
+
+#### Mots-clés
+
+La liste des mots-clés supportés par Godot.
+
+![MotsCles](../../images/motscle1.PNG)
+![MotsCles](../../images/motscle2.PNG)
+
+#### Opérateurs
+
+La liste des opérateurs sur Godot.
+
+![Operateurs](../../images/operateurs1.PNG)
+![Operateurs](../../images/operateurs2.PNG)
+
+#### Littéraux
+
+Exemples de littéraux sur Godot.
+
+![Litteraux](../../images/litteraux.PNG)
+
+\$NodePath et %UniqueNode ne sont pas des littéraux. Ils sont des abréviations pour get_node("NodePath") et get_node("%UniqueNode"). Le symbole _ peut également être utilisé pour rendre les nombres entier et flottants plus visibles.
+
+Littéraux de chaînes régulières sur Godot
+
+![LitReg](../../images/litterauxReg.PNG)
+
+#### Annotations
+
+Les annotations sont des jetons spéciaux qui servent de modificateurs pour un script entier, une déclaration, une instruction ou un emplacement dans le code source. Il commence par @ et il est suivi par un nom. Si une constante est compatible avec le type d'argument requis par l'annotation, elle peut être utilisée comme valeur de cet argument. Les annotations peuvent être écrites ligne par ligne ou sur la même ligne. L'annotation @onready permet d'initialiser les variables quand la fonction _ready est appelée sans devoir les initialiser dans _ready manuellement.
+
+#### Commentaires
+
+Tout ce qui est entre un # et la fin de la ligne est un commentaire. Les commentaires peuvent contenir des mots-clés. Ces mots-clés doivent être en majuscules pour être reconnus.
+- Les mots-clés critiques, qui apparaissent en rouge, sont: ALERT, ATTENTION, CAUTION, CRITICAL, DANGER, SECURITY
+- Les mots-clés d'avertissement, qui apparaissent en jaune, sont: BUG, DEPRECATED, FIXME, HACK, TASK, TBD, TODO, WARNING
+- Les mots-clés d'information, qui apparaissent en vert, sont: INFO, NOTE, NOTICE, TEST, TESTING
+
+Tout ce qui est entre un ## et la fin de la ligne est un commentaire de documentation. Il doit être placé directement au-dessus d'un élément documentable ou en haut d'un fichier. Ce commentaire va apparaitre dans la documentation du script et dans la description de l'inspecteur d'une variable exportée.
+
+#### Régions de code
+
+Les régions de code sont des commentaires spéciaux. Il commence avec #region et termine avec #endregion. Il est possible de le réduire et de le développer en cliquant sur une flèche qui apparaît dans un carré violet à gauche du commentaire.
+
+#### Continuation de la ligne
+
+Pour continuer une ligne de code sur une autre ligne, il suffit d'utiliser un \ à la fin d'une ligne.
+
+#### Types intégrés
+
+Les types intégrés sont transmis comme valeurs. À chaque affectation ou transmission comme argument aux fonctions, une copie est créée. Object, Array, Dictionary et les tableaux compacts sont transmis par référence. Il est possible de créer une copie d'eux avec duplicate().
+- Les types intégrés basiques sont: null, bool, int, float, String, StringName, NodePath.
+- Les types intégrés vectoriels sont: Vector2, Vector2i, Rect2, Vector3, Vector3i, Vector4, Vector4i, Transform2D, Plane, Quaternion, AABB, Basis, Transform3D.
+- Les types intégrés dans le moteur sont: Color, RID, Object.
+- Les types de conteneurs intégrés sont: Array, Tableaux typés, Tableaux compacts, Dictionary, Typed dictionaries, Signal, Callable.
+
+#### Variables
+
+Les variables sont créées avec le mot-clé var. Ils peuvent avoir une spécification de type. Pour spécifier un type, il faut mettre un : après la variable qui est suivi par le type. Le type peut être déduit si la variable est initialisée dans la déclaration. La déduction de type est seulement possible si la valeur a un type défini.
+
+Ordre d'initialisation pour les variables membres
+- Valeur null pour les variables et objets non typés et valeur par défaut du type pour les variables avec un type.
+- Attribution de valeurs, de haut en bas, dans le script
+- La methode _init()
+- Attribution des valeurs exportées
+- Les variables @onready sont initialisées pour les classes dérivées de Node
+- La méthode _ready() est appelée pour les classes dérivées de Node
+
+Les variables statiques appartiennent à la classe. On peut accéder à une variable statique depuis n'importe quelle fonction. On ne peut pas appliquer @onready et @export sur des variables statiques. Elles peuvent avoir des indices de type, des setters et des getters. Une variable statique d'une classe parente est accessible depuis une classe enfant. Les variables statiques empêchent le déchargement d'un script. Il faut placer @static_unload au début du script avant class_name pour nettoyer les données que les variables statiques stockent.
+
+Pour la conversion de type, il faut utiliser l'opérateur de conversion as. Si la valeur est du même type ou l'enfant est du même type, le résultat va être le même objet. La conversion de type donne une valeur null si la valeur n'est pas un type enfant. Les types intégrés sont convertis par force ou le moteur donne une erreur. La conversion de type est aussi utile pour avoir des variables mieux typées quand on travaille avec l'arborescence des scènes.
+
+#### Constantes
 
 Text temp
 
-#### Langages dynamiques.
+#### Fonctions
 
 Text temp
 
-#### Propriétés exportées.
+#### Instructions et flux de contrôle
 
 Text temp
 
-#### Commentaires de documentation.
+#### Classes
 
 Text temp
 
-#### Bonnes pratiques pour GDScript.
+#### Exports
 
 Text temp
 
-#### Typage statique.
+#### Propriétés (setters et getters)
 
 Text temp
 
-#### Système d’avertissement.
+#### Mode tool(outil)
 
 Text temp
 
-#### Chaînes de format.
+#### Gestion de la mémoire
+
+Text temp
+
+#### Signaux
+
+Text temp
+
+#### Mot-clé d'assertion
 
 Text temp
 
@@ -170,3 +249,4 @@ https://docs.godotengine.org/fr/4.x/getting_started/step_by_step/nodes_and_scene
 https://docs.godotengine.org/fr/4.x/engine_details/architecture/godot_architecture_diagram.html
 https://docs.godotengine.org/fr/4.x/getting_started/step_by_step/signals.html
 https://fr.wikipedia.org/wiki/Couplage_(informatique)
+https://docs.godotengine.org/fr/4.x/tutorials/scripting/gdscript/gdscript_basics.html
