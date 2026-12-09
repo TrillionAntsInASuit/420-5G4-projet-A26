@@ -89,33 +89,82 @@ Comment ça fonctionne :
 3. Le nœud qui est supposé recevoir le signal s'y connecte, soit dans l'éditeur (l'onglet des signaux du nœud), soit dans le code.
 4. Une fois connecté (ou reçu), la fonction appropriée est exécutée
 
-### Fonctionnalités de Godot
+## Fonctionnalités de Godot
 <!-- Features https://docs.godotengine.org/en/stable/about/list_of_features.html -->
 
-Text temp
+Nous allons aborder quelques fonctionnalités de Godot qui sont les plus utiles a apprendre et maitriser. Bien sur, on ne peut pas tout voir, sinon ce sera trop long.
 
-### Programmation avec GDScript
+### Plate-formes
+Godot a deux plate-formes qu'on peut executer pour les jeux: celui de **l'editeur et des projets exportes** (qui sont executes ensemble) et celui des **projets exportes seulement**.
+
+> Éditeur et projets exportés: Plate-forme de *Windows (x86 et ARM, 64-bit et 32-bit)*, *macOS (x86 et ARM, 64-bit uniquement)*, *Linux (x86 et ARM, 64-bit et 32-bit)*, *Android* (expérimental seulement pour l'instant) et les *Navigateurs Internet* (experimental en 4.0, c'est recommande d'utiliser 3.x a la place)
+
+> Projets exportés seulement: Plate-forme *iOS*
+
+### Éditeur
+
+L'editeur a plusieurs fonctionnalites:
+
+1. Editeur de scene hierarchique
+2. Editeur de scripts integre
+3. Support des editeurs de script comme Vim et VSCode
+4. Débogueur GDScript.
+5. Edition des scenes
+6. Rechargement du script
+7. Et plein d'autres...
+
+Il est aussi possible de téléchargér des plugins depuis Asset Store, ou meme creer vos propres plugins avec GDScript. Pour faire le premier, il faudra téléchargér les projets depuis l'Asset Store dans le gestionnaire et les importer.
+
+### Rendu
+
+Godot 4 possede trois moteurs de rendu:
+
+> **Forward+**: Le plus avancé, uniquement adapté aux plateformes de bureau. Il utilise **Vulkan**, **Direct3D 12**, ou **Metal** comme pilote de rendu et pour le backend, **RenderingDevice**
+
+> **Mobile**: Il a moins de fonctionnalités que **Forward+**, mais rend des scenes simples plus rapidement. Adapté aux plateformes de bureau et mobiles. Il utilise le meme pilote et backend que Forward+
+
+> **Compatibilité (ou Compatibilité GL)**: Le moins avance des trois, adapté aux plateformes de bureau bas de gamme et aux plateformes mobiles. Il utilise **OpenGL** comme driver de rendu
+
+### Scripts
+
+Godot propose 3 façons d'écrire du code : **GDScript**, **C#** et **GDExtension**.
+> **GDScript** : Langage de programmation propre à Godot, conçu spécialement pour le développement de jeux et inspiré notamment de Python par sa syntaxe simple et lisible. Il ressemble à Python, mais possède ses propres fonctionnalités et n'est pas une variante de celui-ci.
+> **C**# : On peut choisir C# pour profiter de ses outils, de son écosystème et de ses fonctionnalités, particulièrement si l'on possède déjà de l'expérience avec ce langage. Cependant, les projets Godot utilisant C# ne peuvent pas être exportés vers le Web (navigateur) dans Godot 4.x.
+> **GDExtension** : Permet d'étendre Godot avec du code compilé écrit dans des langages comme C ou C++, notamment pour intégrer des bibliothèques externes ou améliorer les performances. Elle n'est généralement pas nécessaire pour un jeu classique, puisque GDScript et C# suffisent à la plupart des projets.
+
+## Physique et collisions. 
+
+Godot possède des moteurs physiques 2D et 3D permettant de simuler les interactions entre les objets. Il prend notamment en charge les corps statiques, rigides et contrôlables, les articulations ainsi que la détection des collisions.
+
+## Animation.
+
+Godot permet d'animer pratiquement n'importe quelle propriété d'un objet grâce à des interpolations personnalisables. Il prend également en charge la cinématique directe et inverse, les courbes de Bézier et l'exécution de fonctions pendant une animation.
+
+Les autres fonctionnalités (audio, navigation, réseau, interface graphique, XR et rendu graphique) sont présentées dans la liste complète de la documentation officielle.
+
+
+## Programmation avec GDScript
 <!-- https://docs.godotengine.org/fr/4.x/tutorials/scripting/gdscript/gdscript_basics.html -->
 
-#### Identifiants
+### Identifiants
 
 Les identifiants de Godot peuvent utiliser des lettres a-z et A-Z, les chiffres 0-9 et le symbole _. L'identifiant ne peut pas commencer par une chiffre. L'identifiant peut aussi contenir la majorité des caractères Unicode qui font partie de UAX#31.
 
-#### Mots-clés
+### Mots-clés
 
 La liste des mots-clés supportés par Godot.
 
 ![MotsCles](../../images/motscle1.PNG)
 ![MotsCles](../../images/motscle2.PNG)
 
-#### Opérateurs
+### Opérateurs
 
 La liste des opérateurs sur Godot.
 
 ![Operateurs](../../images/operateurs1.PNG)
 ![Operateurs](../../images/operateurs2.PNG)
 
-#### Littéraux
+### Littéraux
 
 Exemples de littéraux sur Godot.
 
@@ -127,11 +176,11 @@ Littéraux de chaînes régulières sur Godot
 
 ![LitReg](../../images/litterauxReg.PNG)
 
-#### Annotations
+### Annotations
 
 Les annotations sont des jetons spéciaux qui servent de modificateurs pour un script entier, une déclaration, une instruction ou un emplacement dans le code source. Il commence par @ et il est suivi par un nom. Si une constante est compatible avec le type d'argument requis par l'annotation, elle peut être utilisée comme valeur de cet argument. Les annotations peuvent être écrites ligne par ligne ou sur la même ligne. L'annotation @onready permet d'initialiser les variables quand la fonction _ready est appelée sans devoir les initialiser dans _ready manuellement.
 
-#### Commentaires
+### Commentaires
 
 Tout ce qui est entre un # et la fin de la ligne est un commentaire. Les commentaires peuvent contenir des mots-clés. Ces mots-clés doivent être en majuscules pour être reconnus.
 - Les mots-clés critiques, qui apparaissent en rouge, sont: ALERT, ATTENTION, CAUTION, CRITICAL, DANGER, SECURITY
@@ -140,15 +189,15 @@ Tout ce qui est entre un # et la fin de la ligne est un commentaire. Les comment
 
 Tout ce qui est entre un ## et la fin de la ligne est un commentaire de documentation. Il doit être placé directement au-dessus d'un élément documentable ou en haut d'un fichier. Ce commentaire va apparaitre dans la documentation du script et dans la description de l'inspecteur d'une variable exportée.
 
-#### Régions de code
+### Régions de code
 
 Les régions de code sont des commentaires spéciaux. Il commence avec #region et termine avec #endregion. Il est possible de le réduire et de le développer en cliquant sur une flèche qui apparaît dans un carré violet à gauche du commentaire.
 
-#### Continuation de la ligne
+### Continuation de la ligne
 
 Pour continuer une ligne de code sur une autre ligne, il suffit d'utiliser un \ à la fin d'une ligne.
 
-#### Types intégrés
+### Types intégrés
 
 Les types intégrés sont transmis comme valeurs. À chaque affectation ou transmission comme argument aux fonctions, une copie est créée. Object, Array, Dictionary et les tableaux compacts sont transmis par référence. Il est possible de créer une copie d'eux avec duplicate().
 - Les types intégrés basiques sont: null, bool, int, float, String, StringName, NodePath.
@@ -156,7 +205,7 @@ Les types intégrés sont transmis comme valeurs. À chaque affectation ou trans
 - Les types intégrés dans le moteur sont: Color, RID, Object.
 - Les types de conteneurs intégrés sont: Array, Tableaux typés, Tableaux compacts, Dictionary, Typed dictionaries, Signal, Callable.
 
-#### Variables
+### Variables
 
 Les variables sont créées avec le mot-clé var. Ils peuvent avoir une spécification de type. Pour spécifier un type, il faut mettre un : après la variable qui est suivi par le type. Le type peut être déduit si la variable est initialisée dans la déclaration. La déduction de type est seulement possible si la valeur a un type défini.
 
@@ -172,15 +221,15 @@ Les variables statiques appartiennent à la classe. On peut accéder à une vari
 
 Pour la conversion de type, il faut utiliser l'opérateur de conversion as. Si la valeur est du même type ou l'enfant est du même type, le résultat va être le même objet. La conversion de type donne une valeur null si la valeur n'est pas un type enfant. Les types intégrés sont convertis par force ou le moteur donne une erreur. La conversion de type est aussi utile pour avoir des variables mieux typées quand on travaille avec l'arborescence des scènes.
 
-#### Constantes
+### Constantes
 
 Les constantes désignent des valeurs qui ne changent pas après leur assignation. On utilise le mot-clé const pour créer les constantes. Il est aussi possible d'utiliser le mot-clé enum pour créer des constantes consécutives facilement. Si un nom est attribué à un enum, toutes les clés vont être mises dans un constant Dictionary de ce nom. Donc il est possible d'utiliser les méthodes constantes d'un dictionnaire à partir d'un enum nommé. Ceci est seulement possible pour les enums de GDScript et non ceux des classes natives.
 
-#### Fonctions
+### Fonctions
 
 La valeur de retour par défaut d'une fonction dans Godot est null. Il y a une variable self qui permet d'accéder aux membres de la classe, mais il n'est pas requis d'être utilisé. Pour référencer une fonction, il faut utiliser .call(). Sur Godot, il est possible d'utiliser des fonctions lambda, des fonctions statiques, des fonctions variadiques et des fonctions abstraites.
 
-#### Instructions et flux de contrôle
+### Instructions et flux de contrôle
 
 Une expression est une séquence ordonnée d'opérateurs et d'opérandes qui renvoie une valeur.
 ![Expressions](../../images/expressions.PNG)
@@ -209,36 +258,33 @@ match x:
 		print("It's not 1 or 2. I don't care to be honest.") # Motif générique
 ```
 
-#### Classes
+### Classes
 
 Pour donner un nom à une classe, il faut utiliser le mot-clé class_name. On peut aussi utiliser l'annotation @icon pour donner une icône à la classe dans l'éditeur. On peut utiliser les classes nommées sans load ou preload dans d'autres scripts. Il faut utiliser l'annotation @abstract pour faire une classe abstraite. Une classe, en utilisant le mot-clé extends, peut hériter d'une classe globale, d'une autre classe ou d'une classe interne à l'intérieur d'un autre fichier de classe. Cependant, l'héritage multiple n'est pas possible. On utilise le mot-clé super pour accéder aux fonctions dans une classe parente. On utilise _init pour le constructeur de la classe et _static_init pour faire un constructeur statique. Les classes internes sont définies avec le mot-clé class et sont instanciées avec (Nom de la classe).new().
 
-#### Exports
+### Exports
 
 L'exportation est faite avec les annotations. Les propriétés exportées sont modifiables dans l'éditeur de propriétés. Les annotations d'exportation sont @export, @export_group, @export_subgroup, @export_category, @export_custom, @export_file, @export_dir, @export_global_file, @export_global_dir, @export_multiline, @export_range, @export_exp_easing, @export_color_no_alpha, @export_node_path, @export_flags, @export_flags_2d_physics, @export_flags_2d_render, @export_flags_2d_navigation, @export_enum, @export_storage et @export_tool_button.
 
-#### Propriétés (setters et getters)
+### Propriétés (setters et getters)
 
 Godot utilise les mots-clés set et get pour modifier et récupérer la valeur d'une variable après son initialisation. Pour utiliser des fonctions existantes comme setter et getter, il faut utiliser une syntaxe alternative:
 ```gdscript
 var my_prop: get = get_my_prop, set = set_my_prop
 ```
 
-#### Mode tool(outil)
+### Mode tool(outil)
 
 Il faut placer l'annotation @tool en haut du fichier pour exécuter des scripts dans l'éditeur.
 
-#### Gestion de la mémoire
+### Gestion de la mémoire
 
 La classe RefCounted et toutes les classes qui en héritent sont libérées quand elles ne sont plus utilisées. Les instances de classes qui ne sont pas RefCounted se libèrent avec free() ou queue_free() pour les nœuds. La fonction weakref() permet de créer une référence faible à un objet sans empêcher la libération automatique de cet objet.
 
-#### Mot-clé d'assertion
 
-Le mot-clé d'assertion est assert et il sert pour le débogage. Il vérifie si une condition passe ou non. Les mots-clés d'assertion sont ignorés dans une compilation sans débogage.
+## Différences entre 2D et 3D dans Godot.
 
-### Différences entre 2D et 3D dans Godot.
-
-#### 2D
+### 2D
 
 Godot contient un moteur de rendu dédié, un système physique et des fonctionnalités conçues spécifiquement pour la 2D. Il faut utiliser l'espace de travail 2D pour faire les scènes 2D, créer des niveaux ou créer des interfaces utilisateurs. Pour utiliser l'espace de travail 2D, il faut soit sélectionner un nœud 2D dans l'arborescence des scènes, soit utiliser le sélecteur d'espace de travail situé en haut de l'éditeur. L'éditeur contient des tabulations pour changer de scènes. Dans la fenêtre d'affichage 2D, il est possible de déposer des nœuds compatibles. Sans touche, le nœud est ajouté comme frère. S'il s'agit du nœud racine, il est ajouté comme enfant. Avec SHIFT appuyé, le nœud est ajouté comme enfant du nœud sélectionné. Avec ALT appuyé, le nœud est ajouté comme enfant du nœud racine. Avec les deux appuyés, le type de nœud est sélectionnable.
 
@@ -250,7 +296,7 @@ Dans la fenêtre d'affichage, un clic du bouton du milieu permet de glisser la v
 
 CanvasItem est le nœud pour le 2D, Node2D est le nœud pour les objets de jeu 2D et Control est le nœud pour les GUI. Il est possible d'utiliser des nœuds 3D dans une scène 2D en utilisant un SubViewport.
 
-#### 3D
+### 3D
 
 Dans Godot, la plupart des nœuds dans le 2D et le 3D sont similaires. Pour utiliser l'espace de travail 3D, il faut soit sélectionner un nœud 3D dans l'arborescence des scènes, soit utiliser le sélecteur d'espace de travail situé en haut de l'éditeur. L'éditeur contient des tabulations pour changer de scènes.
 
@@ -264,7 +310,7 @@ Node3D est le nœud pour tout ce qui est 3D. Contrairement au 2D, où le chargem
 
 Godot offre un nœud WorldEnvironment qui permet de modifier la couleur d’arrière-plan, de choisir le mode d’arrière-plan et d’appliquer plusieurs effets de post-traitement intégrés. Une scène 3D qui manque de WorldEnvironment ou de DirectionalLight3D utilise un aperçu pour l’environnement et la lumière. Cet aperçu est seulement visible dans l’éditeur et peut être annulé si l’icône dans le menu est appuyée. Pour afficher les objets de la scène, il faut avoir le nœud Camera3D. Les caméras peuvent fonctionner en projection orthogonale ou perspective. Les caméras sont associées à une fenêtre d'affichage parente ou grand-parente. La racine de l'arborescence de la scène est une fenêtre d'affichage, alors les caméras vont s’afficher sur la racine par défaut. Pour afficher une autre fenêtre d’affichage, il faut ajouter une caméra comme enfant à cette dernière. La première caméra qui entre dans l'arborescence de la scène deviendra la caméra active. La propriété <<current>> change la caméra active. Si une caméra active quitte, la première caméra dans l'arborescence deviendra la caméra active.
 
-### Sources.
+## Sources.
 
 https://docs.godotengine.org/en/stable/
 https://docs.godotengine.org/en/stable/tutorials/2d/introduction_to_2d.html
@@ -275,3 +321,4 @@ https://docs.godotengine.org/fr/4.x/getting_started/step_by_step/signals.html
 https://fr.wikipedia.org/wiki/Couplage_(informatique)
 https://docs.godotengine.org/fr/4.x/tutorials/scripting/gdscript/gdscript_basics.html
 https://docs.godotengine.org/fr/4.x/tutorials/scripting/gdscript/gdscript_exports.html#doc-gdscript-exports
+https://docs.godotengine.org/fr/4.x/about/list_of_features.html
