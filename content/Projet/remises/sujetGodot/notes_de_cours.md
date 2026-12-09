@@ -174,43 +174,67 @@ Pour la conversion de type, il faut utiliser l'opérateur de conversion as. Si 
 
 #### Constantes
 
-Text temp
+Les constantes désignent des valeurs qui ne changent pas après leur assignation. On utilise le mot-clé const pour créer les constantes. Il est aussi possible d'utiliser le mot-clé enum pour créer des constantes consécutives facilement. Si un nom est attribué à un enum, toutes les clés vont être mises dans un constant Dictionary de ce nom. Donc il est possible d'utiliser les méthodes constantes d'un dictionnaire à partir d'un enum nommé. Ceci est seulement possible pour les enums de GDScript et non ceux des classes natives.
 
 #### Fonctions
 
-Text temp
+La valeur de retour par défaut d'une fonction dans Godot est null. Il y a une variable self qui permet d'accéder aux membres de la classe, mais il n'est pas requis d'être utilisé. Pour référencer une fonction, il faut utiliser .call(). Sur Godot, il est possible d'utiliser des fonctions lambda, des fonctions statiques, des fonctions variadiques et des fonctions abstraites.
 
 #### Instructions et flux de contrôle
 
-Text temp
+Une expression est une séquence ordonnée d'opérateurs et d'opérandes qui renvoie une valeur.
+![Expressions](../../images/expressions.PNG)
+
+On peut utiliser if, elif et else pour créer des conditions, while et for pour créer des boucles, et match pour réaliser un branchement.
+
+Le mot-clé match regarde si une valeur testée correspond à un motif. Il existe des motifs littéraux, des motifs d'expression, des motifs génériques, des motifs de liaison, des motifs de tableau, des motifs de dictionnaire et des motifs multiples. Il est aussi possible d'ajouter une expression de garde pour ajouter une condition supplémentaire à une branche.
+
+```gdscript
+match x:
+	1:
+		print("We are number one!") # Motif littéral
+	TYPE_FLOAT:
+		print("float") # Motif d'expression
+	[]:
+		print("Empty array") # Motif de tableau
+	{"name": "Dennis", "age": var age}:
+		print("Dennis is ", age, " years old.") # Motif de dictionnaire
+	"Sword", "Splash potion", "Fist":
+		print("Yep, you've taken damage") # Motifs multiples
+	var new_var when new_var == "Pattern Guard":
+		print("It's something else: ", new_var) # Motif de liaison avec expression de garde
+	var new_var:
+		print("It's something else: ", new_var) # Motif de liaison
+	_:
+		print("It's not 1 or 2. I don't care to be honest.") # Motif générique
+```
 
 #### Classes
 
-Text temp
+Pour donner un nom à une classe, il faut utiliser le mot-clé class_name. On peut aussi utiliser l'annotation @icon pour donner une icône à la classe dans l'éditeur. On peut utiliser les classes nommées sans load ou preload dans d'autres scripts. Il faut utiliser l'annotation @abstract pour faire une classe abstraite. Une classe, en utilisant le mot-clé extends, peut hériter d'une classe globale, d'une autre classe ou d'une classe interne à l'intérieur d'un autre fichier de classe. Cependant, l'héritage multiple n'est pas possible. On utilise le mot-clé super pour accéder aux fonctions dans une classe parente. On utilise _init pour le constructeur de la classe et _static_init pour faire un constructeur statique. Les classes internes sont définies avec le mot-clé class et sont instanciées avec (Nom de la classe).new().
 
 #### Exports
 
-Text temp
+L'exportation est faite avec les annotations. Les propriétés exportées sont modifiables dans l'éditeur de propriétés. Les annotations d'exportation sont @export, @export_group, @export_subgroup, @export_category, @export_custom, @export_file, @export_dir, @export_global_file, @export_global_dir, @export_multiline, @export_range, @export_exp_easing, @export_color_no_alpha, @export_node_path, @export_flags, @export_flags_2d_physics, @export_flags_2d_render, @export_flags_2d_navigation, @export_enum, @export_storage et @export_tool_button.
 
 #### Propriétés (setters et getters)
 
-Text temp
+Godot utilise les mots-clés set et get pour modifier et récupérer la valeur d'une variable après son initialisation. Pour utiliser des fonctions existantes comme setter et getter, il faut utiliser une syntaxe alternative:
+```gdscript
+var my_prop: get = get_my_prop, set = set_my_prop
+```
 
 #### Mode tool(outil)
 
-Text temp
+Il faut placer l'annotation @tool en haut du fichier pour exécuter des scripts dans l'éditeur.
 
 #### Gestion de la mémoire
 
-Text temp
-
-#### Signaux
-
-Text temp
+La classe RefCounted et toutes les classes qui en héritent sont libérées quand elles ne sont plus utilisées. Les instances de classes qui ne sont pas RefCounted se libèrent avec free() ou queue_free() pour les nœuds. La fonction weakref() permet de créer une référence faible à un objet sans empêcher la libération automatique de cet objet.
 
 #### Mot-clé d'assertion
 
-Text temp
+Le mot-clé d'assertion est assert et il sert pour le débogage. Il vérifie si une condition passe ou non. Les mots-clés d'assertion sont ignorés dans une compilation sans débogage.
 
 ### Différences entre 2D et 3D dans Godot.
 
@@ -250,3 +274,4 @@ https://docs.godotengine.org/fr/4.x/engine_details/architecture/godot_architectu
 https://docs.godotengine.org/fr/4.x/getting_started/step_by_step/signals.html
 https://fr.wikipedia.org/wiki/Couplage_(informatique)
 https://docs.godotengine.org/fr/4.x/tutorials/scripting/gdscript/gdscript_basics.html
+https://docs.godotengine.org/fr/4.x/tutorials/scripting/gdscript/gdscript_exports.html#doc-gdscript-exports
